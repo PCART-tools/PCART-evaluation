@@ -19,15 +19,17 @@ RQ3/
 ```
 
 ## :package: Associated Environment Archives
-A cloud storage link is provided for downloading the source code and virtual environments of the tested projects.
-These archives are available at: [link1](https://drive.google.com/drive/folders/1E_8yLmzMew19R8Vs3OjetNDZvtyPMl0x) or [link2](https://pan.nuaa.edu.cn/share/91e95ef8fac3e71dd01f188b2f) (faster in China)
+
+Download the project source code and virtual environments from the `Real-world Python Projects` folder on [Google Drive](https://drive.google.com/drive/folders/1E_8yLmzMew19R8Vs3OjetNDZvtyPMl0x) or [WPS Docs](https://plus.wps.cn/fab/ent/fl/cqWy4wqs2hqP) (faster in China).
+
+For WPS Docs, sign in with a WPS account, select the file, and choose **普通下载** (Standard Download). If the filename ends in `.tar.gz.zip`, unzip it once to get the original `.tar.gz` archive.
 
 ### :open_file_folder: Cloud Storage Structure
-The cloud storage contains:
-- **`*.zip`** → The source code of the tested projects.
-- **`*.tar.gz`** → Virtual environments compressed using`conda pack` for both current and upgraded versions.
+- **Project source code** comes in a regular ZIP file (e.g., `AIBO.zip`). Unzip it once.
+- **Conda environments** for the current and upgraded versions are packaged with `conda pack` as `.tar.gz` files. On WPS Docs, each file has an extra ZIP wrapper (e.g., `AIBO1.10.0.tar.gz.zip`).
 
 ### **Example Directory Layout**
+The example below shows the environment archives after removing the outer ZIP files.
 ```bash
 ./
 ├── AIBO
@@ -41,7 +43,8 @@ The cloud storage contains:
 ```
 
 ### :hammer_and_wrench: **Extracting and Using Conda Environments**
-To extract and use a downloaded Conda environment, run:
+Place the `.tar.gz` archive in your Conda `envs` directory, then extract it with `tar` as shown below. Replace `envName` with the archive name without the `.tar.gz` suffix.
+
 ```bash
 cd /home/usr/anaconda3/envs
 mkdir envName
